@@ -290,6 +290,7 @@ const Music = (() => {
     $("#intro").classList.add("gone");
     document.body.classList.remove("locked");
     musicBtn.classList.remove("hidden");
+    $("#made-by").classList.remove("hidden");
     if (Music.start()) musicBtn.classList.add("playing");
     Confetti.burst({ count: 180 });
     startTypewriter();

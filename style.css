@@ -179,6 +179,22 @@ body.locked { overflow: hidden; }
 .music-btn.muted { opacity: 0.55; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
+.made-by {
+  position: fixed;
+  right: 78px; bottom: 26px;
+  z-index: 150;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 4px 12px rgba(230, 57, 114, 0.25);
+  font-family: var(--hand);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--rose);
+  pointer-events: none;
+}
+.made-by .beat { display: inline-block; animation: heartbeat 1.2s ease-in-out infinite; }
+
 /* ---------------- Layout ---------------- */
 main { position: relative; z-index: 1; }
 
