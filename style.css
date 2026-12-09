@@ -165,7 +165,7 @@ body.locked { overflow: hidden; }
 /* ---------------- Music ---------------- */
 .music-btn {
   position: fixed;
-  right: 16px; bottom: 16px;
+  left: 16px; bottom: 16px;
   z-index: 150;
   width: 52px; height: 52px;
   border-radius: 50%;
@@ -181,7 +181,7 @@ body.locked { overflow: hidden; }
 
 .made-by {
   position: fixed;
-  right: 78px; bottom: 26px;
+  left: 78px; bottom: 26px;
   z-index: 150;
   padding: 6px 14px;
   border-radius: 999px;
