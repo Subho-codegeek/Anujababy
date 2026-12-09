@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>For My Baby, Anuja 💖</title>
+  <meta name="description" content="A little corner of the internet made just for Anuja 💕" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💖</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+  <canvas id="bg-hearts"></canvas>
+  <canvas id="confetti"></canvas>
+
+  <!-- ============ ENVELOPE INTRO ============ -->
+  <div id="intro">
+    <p class="intro-hint">You've got mail, baby 💌</p>
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the envelope">
+      <div class="env-back"></div>
+      <div class="letter">
+        <p class="letter-to">To my Anuja,</p>
+        <p>This little website is made with all my love, only for you.</p>
+        <p class="letter-sign">Smile, baby. 😊</p>
+      </div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="env-seal">❤</div>
+    </div>
+    <p class="intro-tap" id="intro-tap">Tap the envelope</p>
+    <button class="btn btn-glow hidden" id="enter-btn">Open your surprise ✨</button>
+  </div>
+
+  <button id="music-btn" class="music-btn hidden" aria-label="Toggle music">🎵</button>
+
+  <main id="site">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-photo-wrap">
+        <div class="hero-photo heart-mask">
+          <img src="images/anuja-hearts.jpg" alt="Anuja" />
+        </div>
+        <span class="orbit o1">💖</span><span class="orbit o2">✨</span><span class="orbit o3">🌸</span>
+      </div>
+      <p class="hero-hi">Hey you, it's all for you...</p>
+      <h1 class="hero-name">Anuja</h1>
+      <p class="hero-sub">my <span id="typewriter"></span><span class="caret">|</span></p>
+      <a href="#gallery" class="scroll-down">scroll down, baby<span>⌄</span></a>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section" id="gallery">
+      <h2 class="title">Evidence of the most beautiful girl in the world</h2>
+      <p class="subtitle">Tap a photo to read what I think when I see it 💭</p>
+      <div class="polaroids">
+        <div class="polaroid" style="--r:-5deg">
+          <div class="pol-inner">
+            <div class="pol-front">
+              <img src="images/anuja-pout.jpg" alt="Anuja doing her cute pout" loading="lazy" />
+              <p>Exhibit A: The Pout 😗</p>
+            </div>
+            <div class="pol-back">
+              <p>The pout that wins every argument. I lose every single time, and I don't even mind. 😘</p>
+            </div>
+          </div>
+        </div>
+        <div class="polaroid" style="--r:4deg">
+          <div class="pol-inner">
+            <div class="pol-front">
+              <img src="images/anuja-saree.jpg" alt="Anuja in a beautiful saree" loading="lazy" />
+              <p>Exhibit B: An actual goddess 🪷</p>
+            </div>
+            <div class="pol-back">
+              <p>The fairy lights behind you were trying so hard, but you outshine all of them. ✨</p>
+            </div>
+          </div>
+        </div>
+        <div class="polaroid" style="--r:-3deg">
+          <div class="pol-inner">
+            <div class="pol-front">
+              <img src="images/anuja-cool.jpg" alt="Anuja looking cool in sunglasses" loading="lazy" />
+              <p>Exhibit C: Too cool 😎</p>
+            </div>
+            <div class="pol-back">
+              <p>A whole garden full of flowers and you're still the prettiest one there. 🌸</p>
+            </div>
+          </div>
+        </div>
+        <div class="polaroid" style="--r:6deg">
+          <div class="pol-inner">
+            <div class="pol-front">
+              <img src="images/anuja-hearts.jpg" alt="Anuja with hearts" loading="lazy" />
+              <p>Exhibit D: All mine 💕</p>
+            </div>
+            <div class="pol-back">
+              <p>Soft, cute and the face I want to see every morning, forever and ever. 🥹</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REASONS JAR ============ -->
+    <section class="section" id="reasons">
+      <h2 class="title">Jar of reasons why I love you</h2>
+      <p class="subtitle">Tap the jar. Spoiler: it never runs out. 🫙</p>
+      <div class="jar-area">
+        <button class="jar" id="jar" aria-label="Get a reason">
+          <span class="jar-lid"></span>
+          <span class="jar-body">
+            <span class="jar-hearts">💗💖💝<br />💕💓💞<br />💘💗💖</span>
+            <span class="jar-label">Reasons</span>
+          </span>
+        </button>
+        <div class="note" id="reason-note">
+          <span class="note-num" id="reason-num">#0</span>
+          <p id="reason-text">Go on, tap the jar, baby 👆</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOVE METER ============ -->
+    <section class="section" id="meter">
+      <h2 class="title">How much do I love you?</h2>
+      <p class="subtitle">Let's measure it scientifically 🔬</p>
+      <div class="meter-card" id="meter-card">
+        <div class="meter-bar"><div class="meter-fill" id="meter-fill"></div></div>
+        <p class="meter-value" id="meter-value">0%</p>
+        <button class="btn" id="meter-btn">Measure my love 💘</button>
+      </div>
+    </section>
+
+    <!-- ============ GAME ============ -->
+    <section class="section" id="game">
+      <h2 class="title">Catch my kisses!</h2>
+      <p class="subtitle">Tap the falling kisses. Catch <b>15</b> to win a prize 😘</p>
+      <div class="game-box" id="game-box">
+        <div class="game-hud"><span>💋 <b id="kiss-count">0</b> / 15</span></div>
+        <button class="btn" id="game-start">Start ▶</button>
+        <div class="game-win hidden" id="game-win">
+          <p class="big">You caught them all! 🏆</p>
+          <p>Prize: a million more kisses, delivered in person. No expiry date. 💋</p>
+          <button class="btn btn-small" id="game-again">Play again</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COUPONS ============ -->
+    <section class="section" id="coupons">
+      <h2 class="title">Love coupons, just for you</h2>
+      <p class="subtitle">Scratch them with your finger ✨ (redeemable anytime, forever)</p>
+      <div class="coupons">
+        <div class="coupon">
+          <div class="coupon-content"><span>🤗</span><b>Unlimited Hugs</b><small>Long ones. The squishy kind.</small></div>
+          <canvas class="scratch"></canvas>
+        </div>
+        <div class="coupon">
+          <div class="coupon-content"><span>💐</span><b>Surprise Flowers</b><small>A pretty bouquet for my prettiest flower, whenever you want.</small></div>
+          <canvas class="scratch"></canvas>
+        </div>
+        <div class="coupon">
+          <div class="coupon-content"><span>😚</span><b>Forehead Kisses</b><small>On demand. Unlimited supply.</small></div>
+          <canvas class="scratch"></canvas>
+        </div>
+        <div class="coupon">
+          <div class="coupon-content"><span>🏳️</span><b>You Win Any Argument</b><small>Even when you're wrong. Especially then.</small></div>
+          <canvas class="scratch"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE QUESTION ============ -->
+    <section class="section" id="question">
+      <h2 class="title">One very important question...</h2>
+      <div class="question-card" id="question-card">
+        <img src="images/anuja-pout.jpg" alt="Anuja" class="q-photo" />
+        <p class="q-text">Anuja, my baby, do you love me? 🥺</p>
+        <div class="q-buttons" id="q-buttons">
+          <button class="btn btn-yes" id="yes-btn">Yes! 💖</button>
+          <button class="btn btn-no" id="no-btn">No</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINALE ============ -->
+    <section class="section finale hidden" id="finale">
+      <div class="big-heart">❤️</div>
+      <h2 class="finale-title">I knew it! 🥰</h2>
+      <div class="finale-letter">
+        <p>My dearest Anuja,</p>
+        <p>You are my favourite person, my favourite notification, and my favourite reason to smile.
+          Every day with you feels like the best day, and I'm so lucky that I get to call you <i>mine</i>.</p>
+        <p>Whenever you feel low, come back here and remember: somebody out there loves you
+          <b>soooooo</b> much, more than all the stars in the sky and all the hearts on this page.</p>
+        <p>Now go smile that pretty smile, baby. 😘</p>
+        <p class="sign">Forever yours ❤️</p>
+      </div>
+      <div class="finale-photos">
+        <img src="images/anuja-saree.jpg" alt="Anuja" loading="lazy" />
+        <img src="images/anuja-cool.jpg" alt="Anuja" loading="lazy" />
+      </div>
+      <button class="btn btn-glow" id="replay-btn">More confetti please 🎉</button>
+    </section>
+
+    <footer>Made with endless love, only for Anuja 💕</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
